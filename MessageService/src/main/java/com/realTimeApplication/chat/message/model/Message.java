@@ -4,8 +4,8 @@ public class Message {
     String _MessageId; //unique message id 
     String _SenderId; //who sent
     String _ReceiverId; //to whom
-    String content; //text message
-    String timeStamp; //when sent
+    String _content; //text message
+    String _timeStamp; //when sent
 
     public Message() {
         //default constructor 
@@ -16,8 +16,8 @@ public class Message {
         this._MessageId = messageId;
         this._SenderId = senderId;
         this._ReceiverId = receiverId;
-        this.content = content;
-        this.timeStamp = timeStamp;
+        this._content = content;
+        this._timeStamp = timeStamp;
     }
 
     //getter and setters 
@@ -47,18 +47,18 @@ public class Message {
 
     //content
     public String get_content() {
-        return content;
+        return _content;
     }
     public void set_content(String content) {
-        this.content = content;
+        this._content = content;
     }
 
     //timeStamp
     public String get_timeStamp() {
-        return timeStamp;
+        return _timeStamp;
     }
     public void set_timeStamp(String timeStamp) {
-        this.timeStamp = timeStamp;
+        this._timeStamp = timeStamp;
     }
 }
 

@@ -5,19 +5,19 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 public class MessageDto {
 
     @JsonProperty("messageid")
-    private String messageId;
+    private String _MessageId;
 
     @JsonProperty("senderid")
-    private String senderId;
+    private String _SenderId;
 
     @JsonProperty("receiverid")
-    private String receiverId;
+    private String _ReceiverId;
 
     @JsonProperty("content")
-    private String content;
+    private String _content;
 
     @JsonProperty("timestamp")
-    private String timeStamp;
+    private String _timeStamp;
 
     private String senderName;
     private String receiverName;
@@ -25,32 +25,32 @@ public class MessageDto {
     public MessageDto() {}
 
     public MessageDto(String messageId, String senderId, String receiverId, String content, String timeStamp) {
-        this.messageId = messageId;
-        this.senderId = senderId;
-        this.receiverId = receiverId;
-        this.content = content;
-        this.timeStamp = timeStamp;
+        this._MessageId = messageId;
+        this._SenderId = senderId;
+        this._ReceiverId = receiverId;
+        this._content = content;
+        this._timeStamp = timeStamp;
     }
 
     // getters and setters
-    public String getMessageId() { return messageId; }
-    public void setMessageId(String messageId) { this.messageId = messageId; }
+    public String get_MessageId() { return _MessageId; }
+    public void set_MessageId(String messageId) { this._MessageId = messageId; }
 
-    public String getSenderId() { return senderId; }
-    public void setSenderId(String senderId) { this.senderId = senderId; }
+    public String get_SenderId() { return _SenderId; }
+    public void set_SenderId(String senderId) { this._SenderId = senderId; }
 
-    public String getReceiverId() { return receiverId; }
-    public void setReceiverId(String receiverId) { this.receiverId = receiverId; }
+    public String get_ReceiverId() { return _ReceiverId; }
+    public void set_ReceiverId(String receiverId) { this._ReceiverId = receiverId; }
 
-    public String getContent() { return content; }
-    public void setContent(String content) { this.content = content; }
+    public String get_content() { return _content; }
+    public void set_content(String content) { this._content = content; }
 
-    public String getTimeStamp() { return timeStamp; }
-    public void setTimeStamp(String timeStamp) { this.timeStamp = timeStamp; }
+    public String get_timeStamp() { return _timeStamp; }
+    public void set_timeStamp(String timeStamp) { this._timeStamp = timeStamp; }
 
-    public String getSenderName() { return senderName; }
-    public void setSenderName(String senderName) { this.senderName = senderName; }
+    public String getsenderName() { return senderName; }
+    public void setsenderName(String senderName) { this.senderName = senderName; }
 
-    public String getReceiverName() { return receiverName; }
-    public void setReceiverName(String receiverName) { this.receiverName = receiverName; }
+    public String getreceiverName() { return receiverName; }
+    public void setreceiverName(String receiverName) { this.receiverName = receiverName; }
 }

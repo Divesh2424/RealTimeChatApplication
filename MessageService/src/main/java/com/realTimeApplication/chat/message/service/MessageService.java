@@ -38,11 +38,11 @@ public class MessageService {
         for (Message m : messages) {
             MessageDto dto = _ModelMapper.map(m, MessageDto.class);
 
-            String senderName = GetUserNameSafe(dto.getSenderId());
-            String receiverName = GetUserNameSafe(dto.getReceiverId());
+            String senderName = GetUserNameSafe(dto.get_SenderId());
+            String receiverName = GetUserNameSafe(dto.get_ReceiverId());
 
-            dto.setSenderName(senderName);
-            dto.setReceiverName(receiverName);
+            dto.setsenderName(senderName);
+            dto.setreceiverName(receiverName);
 
             messageDtos.add(dto);
         }
@@ -54,11 +54,11 @@ public class MessageService {
         Message m = _MessageRepository.GetMessageById(messageId);
         MessageDto dto = _ModelMapper.map(m, MessageDto.class);
 
-        String senderName = GetUserNameSafe(m.get_ReceiverId());
+        String senderName = GetUserNameSafe(m.get_SenderId());
         String receiverName = GetUserNameSafe(m.get_ReceiverId());
 
-        dto.setSenderName(senderName);
-        dto.setReceiverName(receiverName);
+        dto.setsenderName(senderName);
+        dto.setreceiverName(receiverName);
 
         return dto;
     }

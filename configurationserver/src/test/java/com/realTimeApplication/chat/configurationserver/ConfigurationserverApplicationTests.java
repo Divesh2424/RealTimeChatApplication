@@ -1,10 +1,10 @@
-package com.realTimeApplication.chat.servicediscovery;
+package com.realTimeApplication.chat.configurationserver;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ServicediscoveryApplicationTests {
+class ConfigurationserverApplicationTests {
 
 	@Test
 	void contextLoads() {
